@@ -1,12 +1,12 @@
 {
-  "id" : "app-agreements-1.1.0-SNAPSHOT.100200000012167",
+  "id" : "app-agreements-1.1.0-SNAPSHOT.100200000012177",
   "name" : "app-agreements",
-  "version" : "1.1.0-SNAPSHOT.100200000012167",
+  "version" : "1.1.0-SNAPSHOT.100200000012177",
   "description" : "Application descriptor for the FOLIO Agreements application",
   "modules" : [ {
-    "id" : "mod-agreements-7.5.0-SNAPSHOT.2094",
+    "id" : "mod-agreements-7.5.0-SNAPSHOT.2104",
     "name" : "mod-agreements",
-    "version" : "7.5.0-SNAPSHOT.2094"
+    "version" : "7.5.0-SNAPSHOT.2104"
   } ],
   "uiModules" : [ {
     "id" : "folio_agreements-12.2.1099000000002114",
@@ -35,7 +35,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-agreements-7.5.0-SNAPSHOT.2094",
+    "id" : "mod-agreements-7.5.0-SNAPSHOT.2104",
     "name" : "mod-agreements",
     "requires" : [ {
       "id" : "okapi",
@@ -1420,7 +1420,7 @@
       "visible" : false
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-agreements:7.5.0-SNAPSHOT.2094",
+      "dockerImage" : "folioci/mod-agreements:7.5.0-SNAPSHOT.2104",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
